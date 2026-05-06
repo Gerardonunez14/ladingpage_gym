@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AuthApp</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/authapp-styles (1).css" />
+</head>
+<!--
+  index.html — Punto de entrada de la aplicación.
+  Redirige automáticamente:
+    · Si hay sesión activa  → dashboard.html
+    · Si no hay sesión      → login.html
+-->
+<body data-page="index">
+  <!-- Pantalla de carga mientras se evalúa la sesión -->
+  <div class="app-wrapper">
+    <div class="card" style="text-align:center; padding: 48px 36px;">
+      <div class="brand">Auth<span>App</span></div>
+      <p class="screen-sub" style="margin-top: 8px;">Cargando…</p>
+    </div>
+  </div>
+
+  <script src="js/authapp-app  (1).js"></script>
+  <script>
+    // Redirigir inmediatamente según el estado de sesión
+    if (getSession()) {
+      navigate('dashboard.html');
+    } else {
+      navigate('login.html');
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AuthApp — Crear cuenta</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/authapp-styles (1).css" />
+</head>
+<!--
+  data-page="registro" → el listener de ENTER llama a doRegister()
+-->
+<body data-page="registro">
+
+  <div class="app-wrapper">
+    <div class="card">
+
+      <!-- Brand -->
+      <a class="brand" href="index.html">Auth<span>App</span></a>
+
+      <!-- Título -->
+      <div class="screen-title">Crear cuenta</div>
+      <p class="screen-sub">Completá todos los campos para registrarte.</p>
+
+      <!-- Mensaje de estado -->
+      <div id="msg-register" class="msg"></div>
+
+      <!-- Formulario -->
+      <div class="field">
+        <label for="reg-user">Usuario</label>
+        <input id="reg-user" type="text" placeholder="tu_usuario" autocomplete="username" />
+      </div>
+      <div class="field">
+        <label for="reg-phone">Teléfono (formato: 549381XXXXXXX)</label>
+        <input id="reg-phone" type="tel" placeholder="549381XXXXXXX" autocomplete="tel" />
+      </div>
+      <div class="field">
+        <label for="reg-pass">Contraseña</label>
+        <input id="reg-pass" type="password" placeholder="••••••••" autocomplete="new-password" />
+      </div>
+
+      <button class="btn btn-primary" onclick="doRegister()">Registrarme</button>
+
+      <div class="link-row">
+        ¿Ya tenés cuenta? <a href="login.html">Iniciar sesión</a>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="js/authapp-app  (1).js"></script>
+  <script>
+    // Si ya hay sesión, ir directo al dashboard
+    requireGuest();
+  </script>
+</body>
+</html>

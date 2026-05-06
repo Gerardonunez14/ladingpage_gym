@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INICIO SESIÓN — Iniciar sesión</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/authapp-styles (1).css" />
+</head>
+<!--
+  data-page="login" → el listener de ENTER llama a doLogin()
+-->
+<body data-page="login">
+
+  <div class="app-wrapper">
+    <div class="card">
+
+      <!-- Brand -->
+      <a class="brand" href="index.html">NACHO<span>GYM</span></a>
+      <p class="screen-sub" style="margin-bottom:24px;">Tu sesión segura, sin complicaciones.</p>
+
+      <!-- Título -->
+      <div class="screen-title">Iniciar sesión</div>
+      <p class="screen-sub">Ingresá tus datos para continuar.</p>
+
+      <!-- Mensaje de estado -->
+      <div id="msg-login" class="msg"></div>
+
+      <!-- Formulario -->
+      <div class="field">
+        <label for="login-user">Usuario</label>
+        <input id="login-user" type="text" placeholder="tu_usuario" autocomplete="username" />
+      </div>
+      <div class="field">
+        <label for="login-pass">Contraseña</label>
+        <input id="login-pass" type="password" placeholder="••••••••" autocomplete="current-password" />
+      </div>
+
+      <button class="btn btn-primary" onclick="doLogin()">Ingresar</button>
+
+      <div class="link-row">
+        <a href="recuperar.html">¿Olvidaste tu contraseña?</a>
+      </div>
+
+      <div class="divider">o</div>
+
+      <a class="btn btn-ghost" href="registro.html">Crear cuenta</a>
+
+    </div>
+  </div>
+
+  <script src="js/authapp-app  (1).js"></script>
+  <script>
+    // Si ya hay sesión, ir directo al dashboard
+    requireGuest();
+  </script>
+</body>
+</html>

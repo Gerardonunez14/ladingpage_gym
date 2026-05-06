@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AuthApp — Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/authapp-styles (1).css" />
+</head>
+<body data-page="dashboard">
+
+  <div class="app-wrapper">
+    <div class="card">
+
+      <!-- Brand -->
+      <a class="brand" href="index.html">Auth<span>App</span></a>
+
+      <!-- Bienvenida -->
+      <div class="screen-title dash-welcome">¡Bienvenido! 🎉</div>
+      <p class="screen-sub">Sesión iniciada correctamente.</p>
+
+      <!-- Banner de éxito -->
+      <div class="msg success show" style="margin-bottom:24px;">
+        ✅ Login exitoso — sesión activa.
+      </div>
+
+      <!-- Nombre de usuario -->
+      <p class="dash-user-label">
+        Usuario: <strong id="dash-user"></strong>
+      </p>
+
+      <!-- Cerrar sesión -->
+      <button class="btn btn-ghost" onclick="doLogout()">Cerrar sesión</button>
+
+    </div>
+  </div>
+
+  <script src="js/authapp-app  (1).js"></script>
+  <script>
+    // Verifica sesión y pinta el nombre del usuario
+    initDashboard();
+  </script>
+</body>
+</html>

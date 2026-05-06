@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AuthApp — Nueva contraseña</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/authapp-styles (1).css" />
+</head>
+<!--
+  data-page="nueva-password" → el listener de ENTER llama a doChangePassword()
+-->
+<body data-page="nueva-password">
+
+  <div class="app-wrapper">
+    <div class="card">
+
+      <!-- Brand -->
+      <a class="brand" href="index.html">Auth<span>App</span></a>
+
+      <!-- Título -->
+      <div class="screen-title">Nueva contraseña</div>
+      <p class="screen-sub">Elegí una contraseña segura.</p>
+
+      <!-- Mensaje de estado -->
+      <div id="msg-newpass" class="msg"></div>
+
+      <!-- Formulario -->
+      <div class="field">
+        <label for="new-pass1">Nueva contraseña</label>
+        <input id="new-pass1" type="password" placeholder="••••••••" autocomplete="new-password" />
+      </div>
+      <div class="field">
+        <label for="new-pass2">Confirmar contraseña</label>
+        <input id="new-pass2" type="password" placeholder="••••••••" autocomplete="new-password" />
+      </div>
+
+      <button class="btn btn-primary" onclick="doChangePassword()">Guardar contraseña</button>
+
+      <div class="link-row">
+        <a href="recuperar.html">← Volver</a>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="js/authapp-app  (1).js"></script>
+  <script>
+    // Guard: sin datos de recuperación válidos no se puede estar aquí
+    requireRecovery();
+  </script>
+</body>
+</html>
